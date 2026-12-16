@@ -13,3 +13,11 @@ dependencies = [
     "sqlmodel>=0.0.38",
     "trafilatura>=2.0.0",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
