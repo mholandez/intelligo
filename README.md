@@ -4,7 +4,7 @@
     <h3>Translate your favourite Asian web novels to English</h3>
 </div>
 
-![Python 3.11+](https://img.shields.io/badge/python-%3E=3.11-blue?logo=python)
+![Python 3.12+](https://img.shields.io/badge/python-%3E=3.12-blue?logo=python)
 
 Intelligo is a web app for translating web novels chapter by chapter. As you
 translate, it builds a per-novel **glossary** of recurring terms — character and
