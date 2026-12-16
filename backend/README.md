@@ -20,6 +20,16 @@ echo "OPENROUTER_API_KEY=..." >> ../.env.local    # required for translation
 uv run fastapi dev                                 # http://127.0.0.1:8000  (docs at /docs)
 ```
 
+### Tests
+
+```bash
+uv run pytest
+```
+
+Tests use an in-memory SQLite database and mock both LLM agents, so they need no
+API key and never touch `novels.db` or `translations/`. CI runs them on every
+pull request (`.github/workflows/ci.yml`).
+
 ### Environment variables
 
 On startup the backend loads `.env.local` from the **repo root** (one level above
