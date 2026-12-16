@@ -32,8 +32,9 @@ gitignored — never commit your key.
 | `OPENROUTER_API_BASE` | no | Override the OpenRouter API base URL |
 | `OPENROUTER_APP_TITLE` / `OPENROUTER_APP_URL` | no | Attribution headers sent to OpenRouter |
 
-The translation model is configured in `app/translation.py` (`MODEL`, currently
-`google/gemini-2.5-flash`).
+Models are configured in `app/translation.py`: `GLOSSARY_MODEL` (currently
+`google/gemini-2.5-flash`) builds the glossary, and `TRANSLATION_MODEL`
+(currently `google/gemini-3.5-flash`) translates chapters.
 
 ## How translation works
 
